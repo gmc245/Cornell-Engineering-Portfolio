@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320">
+  <title>Automobile vapor-compression refrigeration cycle</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#34536b"/>
+    </marker>
+  </defs>
+  <rect width="720" height="320" fill="#edf5f8"/>
+  <g fill="#fff" stroke="#34536b" stroke-width="2">
+    <rect x="70" y="44" width="220" height="70" rx="10"/>
+    <rect x="430" y="44" width="220" height="70" rx="10"/>
+    <rect x="430" y="206" width="220" height="70" rx="10"/>
+    <rect x="70" y="206" width="220" height="70" rx="10"/>
+  </g>
+  <g fill="none" stroke="#34536b" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M296 79H424"/>
+    <path d="M540 120V200"/>
+    <path d="M424 241H296"/>
+    <path d="M180 200V120"/>
+  </g>
+  <g font-family="system-ui, sans-serif" text-anchor="middle" dominant-baseline="middle" fill="#18364b">
+    <g font-size="23" font-weight="600">
+      <text x="180" y="79">Compressor</text>
+      <text x="540" y="79">Condenser</text>
+      <text x="540" y="241">Expansion valve</text>
+      <text x="180" y="241">Evaporator</text>
+    </g>
+    <g font-size="18">
+      <text x="360" y="60">2</text>
+      <text x="560" y="160">3</text>
+      <text x="360" y="222">4</text>
+      <text x="160" y="160">1</text>
+    </g>
+  </g>
+</svg>
