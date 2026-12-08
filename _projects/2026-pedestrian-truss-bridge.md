@@ -17,8 +17,6 @@ The bridge concept uses two identical steel Pratt trusses spaced 2.0 m apart. Th
 
 ## Geometry and load path
 
-![Dimensioned side elevation and free-body diagram]({{ '/assets/images/engrd2020-pratt-truss.svg' | relative_url }})
-
 Each elevation spans 12 m between B0 and B6, with six 2.0 m panels. B0 is pinned and B6 is supported by a roller. B0–B6 are the deck-level joints. T1–T5 sit directly above B1–B5. Identical longitudinal trusses run along each side of the deck. Transverse floor beams are assumed to deliver pedestrian loading to the B joints, with equal sharing between the trusses. Under downward loads the Pratt arrangement puts the long interior diagonals primarily in tension.
 
 ## Free-body diagram and reactions
@@ -63,7 +61,7 @@ Signed axial stress is N/A. The yield safety factor is 250 MPa divided by the st
 | B3–T4 | 2.828 | 42.4 × 3.2 | 1.977 | 5.02 | 49.84 | 0.7071 |
 | B4–T5 | 2.828 | 42.4 × 3.2 | 5.930 | 15.05 | 16.61 | 0.7071 |
 
-Positive force indicates tension. Negative force indicates compression.
+Positive force indicates tension. Negative force indicates compression. For example, B2–B3 carries 11.175 kN in tension. Its 394.1 mm² area gives 28.36 MPa axial stress and a yield safety factor of 250 / 28.36 = 8.82, the lowest in the trial (tied with B3–B4).
 
 ## Vertical deflection
 
