@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="title">
+<title id="title">Six-panel Pratt truss, dimensioned elevation and pedestrian-load free-body diagram</title>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#9a3412"/></marker></defs>
+<rect width="800" height="330" fill="#f8fafc"/>
+<g font-family="sans-serif" fill="#142433" text-anchor="middle">
+<text x="400" y="32" font-size="21" font-weight="bold">Pratt truss · side elevation</text>
+<text x="400" y="57" font-size="13">Two identical trusses spaced 2.0 m apart across the deck</text>
+<path d="M100 200L200 200" stroke="#17526d" stroke-width="3"/>
+<path d="M200 200L300 200" stroke="#17526d" stroke-width="3"/>
+<path d="M300 200L400 200" stroke="#17526d" stroke-width="3"/>
+<path d="M400 200L500 200" stroke="#17526d" stroke-width="3"/>
+<path d="M500 200L600 200" stroke="#17526d" stroke-width="3"/>
+<path d="M600 200L700 200" stroke="#17526d" stroke-width="3"/>
+<path d="M200 100L300 100" stroke="#17526d" stroke-width="3"/>
+<path d="M300 100L400 100" stroke="#17526d" stroke-width="3"/>
+<path d="M400 100L500 100" stroke="#17526d" stroke-width="3"/>
+<path d="M500 100L600 100" stroke="#17526d" stroke-width="3"/>
+<path d="M200 200L200 100" stroke="#17526d" stroke-width="3"/>
+<path d="M300 200L300 100" stroke="#17526d" stroke-width="3"/>
+<path d="M400 200L400 100" stroke="#17526d" stroke-width="3"/>
+<path d="M500 200L500 100" stroke="#17526d" stroke-width="3"/>
+<path d="M600 200L600 100" stroke="#17526d" stroke-width="3"/>
+<path d="M100 200L200 100" stroke="#17526d" stroke-width="3"/>
+<path d="M600 100L700 200" stroke="#17526d" stroke-width="3"/>
+<path d="M200 100L300 200" stroke="#17526d" stroke-width="3"/>
+<path d="M300 100L400 200" stroke="#17526d" stroke-width="3"/>
+<path d="M400 200L500 100" stroke="#17526d" stroke-width="3"/>
+<path d="M500 200L600 100" stroke="#17526d" stroke-width="3"/>
+<circle cx="100" cy="200" r="4" fill="#17526d"/><text x="100" y="189" font-size="12">B0</text>
+<circle cx="200" cy="200" r="4" fill="#17526d"/><text x="200" y="189" font-size="12">B1</text>
+<circle cx="300" cy="200" r="4" fill="#17526d"/><text x="300" y="189" font-size="12">B2</text>
+<circle cx="400" cy="200" r="4" fill="#17526d"/><text x="400" y="189" font-size="12">B3</text>
+<circle cx="500" cy="200" r="4" fill="#17526d"/><text x="500" y="189" font-size="12">B4</text>
+<circle cx="600" cy="200" r="4" fill="#17526d"/><text x="600" y="189" font-size="12">B5</text>
+<circle cx="700" cy="200" r="4" fill="#17526d"/><text x="700" y="189" font-size="12">B6</text>
+<circle cx="200" cy="100" r="4" fill="#17526d"/><text x="200" y="89" font-size="12">T1</text>
+<circle cx="300" cy="100" r="4" fill="#17526d"/><text x="300" y="89" font-size="12">T2</text>
+<circle cx="400" cy="100" r="4" fill="#17526d"/><text x="400" y="89" font-size="12">T3</text>
+<circle cx="500" cy="100" r="4" fill="#17526d"/><text x="500" y="89" font-size="12">T4</text>
+<circle cx="600" cy="100" r="4" fill="#17526d"/><text x="600" y="89" font-size="12">T5</text>
+<path d="M100 202l-10 16h20Z M700 202l-10 16h20Z M69 100h-12m6 0v100m-6 0h12 M100 263v12m0-6h600m0-6v12" fill="none" stroke="#475569"/>
+<circle cx="695" cy="222" r="3" fill="none" stroke="#475569"/><circle cx="705" cy="222" r="3" fill="none" stroke="#475569"/>
+<text x="48" y="157" transform="rotate(-90 48 157)" font-size="13">2.0 m</text>
+<text x="400" y="258" font-size="13">6 panels × 2.0 m</text>
+<text x="400" y="289" font-size="13">12.0 m span</text>
+<text x="100" y="240" font-size="12">Pin</text><text x="700" y="240" font-size="12">Roller</text>
+<path d="M118 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="118" y="150" font-size="11" fill="#9a3412">1.25</text>
+<path d="M218 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="218" y="150" font-size="11" fill="#9a3412">2.50</text>
+<path d="M318 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="318" y="150" font-size="11" fill="#9a3412">2.50</text>
+<path d="M418 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="418" y="150" font-size="11" fill="#9a3412">2.50</text>
+<path d="M518 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="518" y="150" font-size="11" fill="#9a3412">2.50</text>
+<path d="M618 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="618" y="150" font-size="11" fill="#9a3412">2.50</text>
+<path d="M718 156v37" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/><text x="718" y="150" font-size="11" fill="#9a3412">1.25</text>
+<path d="M82 228v-26 M682 228v-26" stroke="#9a3412" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="400" y="312" font-size="12" fill="#9a3412">Pedestrian loads shown in kN. Member self-weight is added at the joints in the model.</text>
+</g></svg>
