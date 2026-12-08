@@ -501,3 +501,13 @@ main {
     animation: none !important;
   }
 }
+
+// Preserve diagram labels and give numerical tables their own scroll area.
+.project-hero { display: block; width: 100%; aspect-ratio: auto; position: static; transform: none; }
+.project-card img { object-fit: contain; aspect-ratio: 2 / 1; }
+.project-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.hero-text { max-width: 54ch; }
+.project table { display: block; max-width: 100%; overflow-x: auto; }
+.project th, .project td { overflow-wrap: normal; padding: .5rem .75rem; }
+.project tbody tr:nth-child(even) { background: $surface; }
+@media (max-width: 576px) { .project-gallery { grid-template-columns: 1fr; } }

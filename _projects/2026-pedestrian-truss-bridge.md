@@ -67,7 +67,7 @@ Positive force indicates tension. Negative force indicates compression. For exam
 
 ### Whole-truss free-body diagram
 
-Sketch one longitudinal truss and label the pin at B0, the roller at B6, and the 12 m span. Show the downward pedestrian loads and member self-weight at the joints. Use vertical force balance and moments about B0 to check the two upward reactions. Use the combined loads from the table above, or label pedestrian load and self-weight separately.
+Each truss carries 15.000 kN of pedestrian load and 1.684 kN of member weight. The combined load acts at midspan by symmetry. Its moment about B0 is 16.684 × 6.0 = 100.104 kN·m, giving a roller reaction of 100.104 / 12.0 = 8.342 kN. Vertical equilibrium gives the same reaction at the pin.
 
 {% assign reaction_pdf = '/assets/drawings/bridge-free-body-diagram.pdf' %}
 {% assign reaction_file = site.static_files | where: 'path', reaction_pdf | first %}
@@ -79,7 +79,7 @@ Sketch one longitudinal truss and label the pin at B0, the roller at B6, and the
 
 ### Method of joints at B3
 
-Isolate the bottom midspan joint B3. Show its downward joint load and the five member forces acting along B2–B3, B3–B4, T2–B3, B3–T4, and B3–T3. Write the horizontal and vertical equilibrium equations and use the signed forces from the table to check them. Label each member in tension or compression and show how symmetry cancels the horizontal components in pairs.
+At B3, the two 11.175 kN bottom-chord tensions balance horizontally. The 1.977 kN diagonal tensions each contribute 1.398 kN upward. Together they balance the 2.677 kN joint load and the 0.119 kN downward force from the compressed vertical member. The diagonals’ horizontal components cancel by symmetry.
 
 {% assign joint_pdf = '/assets/drawings/bridge-joint-b3-analysis.pdf' %}
 {% assign joint_file = site.static_files | where: 'path', joint_pdf | first %}
@@ -91,7 +91,7 @@ Isolate the bottom midspan joint B3. Show its downward joint load and the five m
 
 ## Vertical deflection
 
-A downward unit load is applied separately at each unconstrained joint. Its induced member-force coefficients n are obtained from the same equilibrium matrix. The vertical displacement is the sum of N × n × L / (E × A), using N in newtons and dimensions in metres. The bottom midspan joint B3 moves downward 2.68 mm. The largest joint displacement occurs at the top midspan joint T3 and is 2.68 mm. [Virtual work method](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Introduction_to_Aerospace_Structures_and_Materials_%28Alderliesten%29/03%3A_Analysis_of_Statically_Indeterminate_Structures/08%3A_Deflections_of_Structures-_Work-Energy_Methods/8.01%3A_Virtual_Work_Method)
+A downward unit load is applied separately at each unconstrained joint. Its induced member-force coefficients n are obtained from the same equilibrium matrix. The vertical displacement is the sum of N × n × L / (E × A), using N in newtons and dimensions in metres. The bottom midspan joint B3 moves downward 2.678 mm. The largest joint displacement occurs at the top midspan joint T3 and is 2.681 mm. [Virtual work method](https://eng.libretexts.org/Bookshelves/Mechanical_Engineering/Introduction_to_Aerospace_Structures_and_Materials_%28Alderliesten%29/03%3A_Analysis_of_Statically_Indeterminate_Structures/08%3A_Deflections_of_Structures-_Work-Energy_Methods/8.01%3A_Virtual_Work_Method)
 
 ## Mass and design iterations
 

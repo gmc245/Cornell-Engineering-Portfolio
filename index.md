@@ -3,8 +3,6 @@ layout: home
 title: Home
 ---
 
-## About me
+## About my work
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I study mechanical engineering at Cornell and work on the Cornell FSAE suspension subteam. My coursework explores how geometry affects the weight and stiffness of a bridge and how refrigerant selection changes the power required for automobile air conditioning.

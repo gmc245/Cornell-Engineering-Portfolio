@@ -3,58 +3,17 @@ layout: cv
 title: CV
 permalink: /cv/
 ---
-# Curriculum Vitae
-
-[Download my CV]({{ "/assets/CV.pdf" | relative_url }}) in PDF format.
-
-
----
-
-## Objective
-One or two sentences: what you are studying, and what you are looking for next.
-
----
+# Engineering background
 
 ## Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  Graduation: Month, Year
 
----
+Mechanical engineering student at Cornell University.
 
-## Skills
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS  
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting  
+## Project team
 
----
+Suspension subteam member, Cornell FSAE.
 
-## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+## Selected coursework
 
----
-
-## Work Experience
-- **Company name, Intern**  
-  Month, Year to Month, Year  
-  - What you worked on  
-  - What came of it  
-
----
-
-## Achievements & Certifications
-- Certification, issuing organization, year  
-
----
-
-## Extracurricular Activities
-- Member of a club or project team  
-
----
-
-## References
-Available upon request.
-
+- [Lightweight pedestrian truss bridge]({{ '/projects/2026-pedestrian-truss-bridge/' | relative_url }}) · ENGRD 2020. Compared four truss configurations using member mass, safety factor and vertical deflection.
+- [Automobile air conditioning]({{ '/projects/2026-automobile-ac/' | relative_url }}) · Thermodynamics. Evaluated the compressor power and displacement required for a refrigerant conversion.
